@@ -1,1 +1,1 @@
-Welcome to the Teengine wiki!
+Welcome to the Teengine wiki
